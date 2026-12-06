@@ -5,6 +5,7 @@
     "max_items": 4
   },
   "featured_items": [
+    "items/2026-12-01-adaptive-enterprise-article-5.json",
     "items/2026-11-25-adaptive-enterprise-194.json",
     "items/2026-11-18-adaptive-enterprise-article-4.json",
     "items/2026-11-03-adaptive-enterprise-article-3.json",
@@ -19,6 +20,7 @@
       "title": "The Adaptive Enterprise",
       "description": "A five-part series exploring how leaders redesign work, governance and operating models to turn AI capability into measurable business value.",
       "items": [
+        "items/2026-12-01-adaptive-enterprise-article-5.json",
         "items/2026-11-25-adaptive-enterprise-194.json",
         "items/2026-11-18-adaptive-enterprise-article-4.json",
         "items/2026-11-03-adaptive-enterprise-article-3.json",
