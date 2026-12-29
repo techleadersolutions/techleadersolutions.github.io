@@ -10,6 +10,40 @@
 <meta property="og:description" content="Two imaginative worlds. Explore Raphael and The Adventures of Snooker and Lickmann.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://techleadersolutions.github.io/books/">
+<meta property="og:image" content="https://techleadersolutions.github.io/images/john-t-marcante-professional-portrait.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://techleadersolutions.github.io/books/#about",
+      "name": "John T. Marcante",
+      "url": "https://techleadersolutions.github.io/books/",
+      "image": "https://techleadersolutions.github.io/images/john-t-marcante-professional-portrait.jpg"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://techleadersolutions.github.io/books/#raphael",
+      "name": "Raphael",
+      "author": {
+        "@id": "https://techleadersolutions.github.io/books/#about"
+      },
+      "url": "https://techleadersolutions.github.io/books/#raphael"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://techleadersolutions.github.io/books/#snooker",
+      "name": "The Adventures of Snooker and Lickmann: The Beginning",
+      "author": {
+        "@id": "https://techleadersolutions.github.io/books/#about"
+      },
+      "url": "https://techleadersolutions.github.io/books/#snooker"
+    }
+  ]
+}
+</script>
 <style>
 :root{color-scheme:light;--ink:#182329;--muted:#4b5959;--cream:#faf7ef;--paper:#fffdf8;--line:#dcd5c6;--teal:#173f40;--gold:#b68b45}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -21,14 +55,15 @@ header{background:var(--cream);border-bottom:1px solid var(--line)}.nav{display:
 .books{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:stretch}.book{background:var(--paper);border:1px solid var(--line);border-radius:7px;overflow:hidden;display:flex;flex-direction:column}.book-title{display:flex;min-height:15rem;flex-direction:column;justify-content:flex-end;padding:2rem;color:#faf4e7;background:#263c46;position:relative;border-top:5px solid #b8a070}.book-title.fantasy{background:#344a36;border-color:#c6a85e}.book-title .eyebrow{color:#e7d6af}.book-title h3{font-size:clamp(2rem,3.6vw,3.3rem);letter-spacing:-.04em}.book-title .subtitle{font-family:Georgia,serif;font-size:1.1rem;margin-top:.55rem;color:#eae1cf}.book-body{padding:1.8rem;display:flex;flex-direction:column;flex:1}.book-body p{font-size:1rem;line-height:1.7}.book-body .tagline{font-style:italic;color:#4b5959;margin-top:1.2rem}.actions{margin-top:auto;padding-top:1.5rem;display:flex;gap:.65rem;flex-wrap:wrap}.retailer{margin-top:1rem;font-size:.9rem}.audio{border-block:1px solid var(--line);background:#eee8da}.audio-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}.audio-item{border:1px solid #cfc6b6;border-radius:7px;padding:1.5rem;background:var(--paper)}.audio-item h3{font-size:1.6rem;margin:.5rem 0}.status{display:inline-block;color:#515c52;font-size:.75rem;font-weight:720;letter-spacing:.07em;text-transform:uppercase}.audio-item p{color:var(--muted)}.author{display:grid;grid-template-columns:1fr 1.65fr;gap:3rem;align-items:start}.author p{max-width:43rem}.author-portrait{display:block;width:min(100%,230px);height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 28%;border-radius:6px;margin-top:1.25rem;border:1px solid var(--line)}.sequel{border-top:1px solid var(--line);padding-top:1.4rem;margin-top:1.5rem}.sequel h3{font-size:1.45rem;margin-bottom:.35rem}.sequel p{color:var(--muted)}.contact{margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid var(--line)}.contact a{overflow-wrap:anywhere}.footer{border-top:1px solid var(--line);padding:1.6rem 0;color:var(--muted);font-size:.85rem}.footer .wrap{display:flex;gap:1rem;justify-content:space-between;flex-wrap:wrap}
 @media(max-width:720px){.wrap{width:min(100% - 2rem,1120px)}.nav{gap:.55rem}.nav ul{gap:1rem}.hero{padding:3.4rem 0}.hero .wrap,.author{grid-template-columns:1fr;gap:1.5rem}.hero-note{font-size:1.15rem;padding-left:1rem;gap:.7rem}.books,.audio-grid{grid-template-columns:1fr}.book-title{min-height:12rem;padding:1.5rem}.book-body{padding:1.5rem}.section{padding:3.1rem 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero-portrait{margin:0;justify-self:center;width:min(100%,390px);text-align:left}.hero-portrait img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #b4a789;box-shadow:0 15px 45px #0a25294a}.hero-portrait figcaption{font-size:.9rem;color:#eadfcf;margin-top:.6rem}.book-cover{display:block;width:min(100%,185px);height:auto;object-fit:contain;box-shadow:0 10px 25px #0004;border-radius:2px;align-self:center;margin-bottom:1.4rem}.book-title:has(.book-cover){min-height:0;justify-content:flex-start}.nav a{display:inline-flex;min-height:44px;align-items:center}.button:focus-visible{outline-offset:4px}.book-body .retailer a{display:inline-flex;min-height:44px;align-items:center}.hero .wrap{min-width:0}.hero .wrap>*{min-width:0}@media(max-width:720px){.hero-portrait{justify-self:start;width:min(100%,320px)}.book-cover{width:min(100%,160px)}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="#main">John T. Marcante</a><ul><li><a href="#books">Books</a></li><li><a href="#audiobooks">Audiobooks</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav></header>
 <main id="main">
-<section class="hero" aria-labelledby="hero-heading"><div class="wrap"><div><h1 id="hero-heading">Stories that spark the imagination.</h1><p>Mystery, faith, friendship and courage. Discover the novels of John T. Marcante, and begin reading free online.</p><a class="button" href="#books">Explore the books</a></div><div class="hero-note"><span>Discover two worlds</span><a href="#raphael">Raphael</a><a href="#snooker">The Adventures of Snooker and Lickmann</a></div></div></section>
-<section class="section wrap" id="books" aria-labelledby="books-heading"><h2 id="books-heading">The books</h2><p class="intro">Read either novel free in your browser or download an EPUB for your reading app. No signup required.</p><div class="books">
+<section class="hero" aria-labelledby="hero-heading"><div class="wrap"><div><h1 id="hero-heading">Stories that spark the imagination.</h1><p>Mystery, faith, friendship and courage. Discover the novels of John T. Marcante, and begin reading free online.</p><a class="button" href="#books">Explore the books</a></div><figure class="hero-portrait"><img src="../images/john-t-marcante-professional-portrait.jpg" alt="John T. Marcante" width="1100" height="880" decoding="async" fetchpriority="high"><figcaption>John T. Marcante, author</figcaption></figure></div></section>
+<section class="section wrap" id="books" aria-labelledby="books-heading"><h2 id="books-heading">The books</h2><p class="intro">Read either novel free in your browser or download an EPUB for your reading app. No signup required. <a href="#raphael">Raphael</a> · <a href="#snooker">Snooker and Lickmann</a>.</p><div class="books">
 <article class="book" id="raphael" aria-labelledby="raphael-title"><div class="book-title"><span class="eyebrow">Supernatural mystery</span><h3 id="raphael-title">Raphael</h3></div><div class="book-body">
 <p>Raphael, an archangel, longs to walk the earth alongside humanity and experience the depth of human emotion.</p>
 <p>When his wish is granted, his journey begins with the mysterious murder of a young woman, Claire Billet. The people he encounters change his understanding of humanity, just as he changes their lives forever.</p>
@@ -45,7 +80,7 @@ header{background:var(--cream);border-bottom:1px solid var(--line)}.nav{display:
 </div></article>
 </div><aside class="sequel" aria-labelledby="sequel-heading"><h3 id="sequel-heading">The next Snooker and Lickmann adventure</h3><p>Book Two is in development. More information will be shared as the story takes shape.</p></aside></section>
 <section class="section audio" id="audiobooks" aria-labelledby="audio-heading"><div class="wrap"><h2 id="audio-heading">Listen to the stories</h2><p class="intro">Revised audiobook editions are in production. Listening options will be added after final review.</p><div class="audio-grid"><article class="audio-item"><span class="status">In production</span><h3>Raphael</h3><p>Revised audiobook — not yet available here.</p></article><article class="audio-item"><span class="status">In production</span><h3>The Adventures of Snooker and Lickmann: The Beginning</h3><p>Revised audiobook — not yet available here.</p></article></div></div></section>
-<section class="section wrap author" id="about" aria-labelledby="author-heading"><div><span class="eyebrow">About the author</span><h2 id="author-heading">John T. Marcante</h2><img class="author-portrait" src="../images/john-t-marcante-professional-portrait.jpg" alt="John T. Marcante" loading="lazy" decoding="async"></div><div><p>Some of John T. Marcante’s most treasured memories are of sharing bedtime stories with his three children. What began as a way to spark their imaginations grew into a passion for storytelling.</p>
+<section class="section wrap author" id="about" aria-labelledby="author-heading"><div><span class="eyebrow">About the author</span><h2 id="author-heading">John T. Marcante</h2></div><div><p>Some of John T. Marcante’s most treasured memories are of sharing bedtime stories with his three children. What began as a way to spark their imaginations grew into a passion for storytelling.</p>
 <p>John lives in Pennsylvania with his wife and cherishes his role as a husband, father and grandfather. His writing reflects his fascination with the human spirit, the bonds of family and the transformative power of love.</p>
 <div class="contact" id="contact"><h3>Contact the author</h3><p><a href="mailto:marcantejohn@gmail.com">marcantejohn@gmail.com</a></p></div></div></section>
 </main><footer class="footer"><div class="wrap"><span>© John T. Marcante</span><a href="#main">Back to top</a></div></footer></body>
